@@ -1,1 +1,1 @@
-Welcome to the PROJECT-ACOUGANO wiki!
+![Logotipo do Açougano](http://alessandranastassja.com.br/documentacao/logonovo.png)
