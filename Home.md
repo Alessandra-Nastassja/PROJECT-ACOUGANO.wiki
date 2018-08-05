@@ -5,5 +5,7 @@ Este  projeto tem  como  objetivo  aprofundar  o  conhecimento  sobre  o  vegani
 Desenvolvidoras:
 
 [@AlessandraNastassja](https://github.com/Alessandra-Nastassja)
+
 @DeboraFerreira
+
 [@MarinaAndrade](https://github.com/MarinAndrade)
