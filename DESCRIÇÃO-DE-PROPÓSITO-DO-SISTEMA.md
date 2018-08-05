@@ -1,0 +1,7 @@
+Alessandra e Marina, junto com a sócia Débora, queriam um sistema que possibilitasse a venda de suas comidas veganas de maneira fácil e prática através da internet, pois o atendimento pelo telefone, utilizado pela maioria dos estabelecimentos voltados para este público, não é tão eficaz. 
+
+Por isso, foi requisitado um sistema com uma interface da página de administração com uma interface limpa e intuitiva para fácil uso. Além disso, entre as características estão: relatórios de vendas, contendo histórico de vendas, identificação de quem são os principais clientes e o volume de vendas totais em um determinado período; gestão de vendas; controle de estoque; relatório de tráfego; otimização para mecanismos de busca; sistema anti-fraude, backup das informações e sistemas de segurança.  
+
+Também requisitaram uma área de cadastro do cliente, o cliente só poderá realizar a compra caso esteja cadastrado; carrinho com opções de adicionar ou remover item; área com interface limpa de categorização e atualização fácil dos produtos e uma área de pagamento flexível que aceite cartão de crédito, boleto bancário e cupons de descontos. Outras características como: versão mobile e ferramentas de Acessibilidade foram solicitadas. 
+
+Conforme as características e prioridades supracitadas, foi criado o Açougano, um site voltado a persona vegana, que possibilita a compra online de pratos sem origem animal, de maneira fácil e rápida. 
