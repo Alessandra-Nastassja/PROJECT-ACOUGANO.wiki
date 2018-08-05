@@ -14,19 +14,19 @@ ClienteCadastrado = *registro que contém dados do cliente*
 DadosDoCliente = *registro que contém dados do cliente*
 senha1
 
-**CLIENTES **= {UsuarioExcluido}
+**CLIENTES** = {UsuarioExcluido}
 UsuárioExcluido = *registro que permite administrador apagar usuário do sistema*
 
-**PRODUTOS **= {CatProd, EditaProduto, QntdProd}
+**PRODUTOS** = {CatProd, EditaProduto, QntdProd}
 CatProd = *define a categoria do produto*
 nomeCat
 EditaProduto = *registro que permite o usuário editar informações sobre produto e removê-lo*
 QntdProd = *define a quantidade do produto*
 numeroProduto
 
-**VENDAS **= {TerminoCompra}
+**VENDAS** = {TerminoCompra}
 TerminoCompra = cartão + boleto + estado + CEP + cidade + rua + bairro + numero + complemento + referencia
 
-**VENDAS **= {DadosDasVendas} 
+**VENDAS** = {DadosDasVendas} 
 DadosDasVendas=*registro que contém dados das vendas para compor o 
 relatório* QuantidadeProdutoVendas + ValorTotal
