@@ -1,0 +1,1 @@
+![Diagrama de Classes](https://alessandranastassja.com.br/documentacao/7.DIAGRAMA-DE-CLASSES.png)
