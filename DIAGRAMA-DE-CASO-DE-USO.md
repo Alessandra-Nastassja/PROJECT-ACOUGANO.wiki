@@ -1,0 +1,1 @@
+![Diagrama de caso de uso](https://alessandranastassja.com.br/documentacao/6.DIAGRAMA-DE-CASO-DE-USO.png)
