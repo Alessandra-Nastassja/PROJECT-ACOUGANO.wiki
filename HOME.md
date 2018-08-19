@@ -1,4 +1,4 @@
-                     ![Logotipo do Açougano](http://alessandranastassja.com.br/documentacao/logonovo.png)
+![Logotipo do Açougano](http://alessandranastassja.com.br/documentacao/logonovo.png)
 
 # O projeto
  O projeto Açougano tem como proposta fazer um comércio vegano. 
